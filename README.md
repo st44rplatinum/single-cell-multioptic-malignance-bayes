@@ -55,13 +55,6 @@ features. Comparing the two isolates exactly what the independence assumption co
 | Std of difference | 0.0483 | 0.0547 |
 | Fraction where naive is more confident | 0.94 | 0.87 |
 
-## Limitations and next steps
-
-- Only 2 of 6 possible feature pairs were tested with real correlation at four dimensions.
-- No missing-data handling yet — real single-cell multi-omic data rarely has every feature measured for every cell.
-- No calibration check against ground truth yet; the analysis so far compares two models against each other, not either model against real labels.
-- All evidence is simulated; the natural next step is real single-cell data with known malignant/normal labels (e.g. inferCNV-derived CNV scores and a marker-gene expression score).
-
 ## Running it
 
 ```bash
